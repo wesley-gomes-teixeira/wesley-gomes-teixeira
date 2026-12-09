@@ -28,8 +28,8 @@ processos ETL, qualidade e consistência de dados, administração de bancos rel
 otimização de consultas SQL.
 
 Tenho direcionado meus estudos para análise e engenharia de dados, incluindo pipelines,
-Data Warehouse, Data Lake, governança de dados e visualização de informações para apoiar
-a tomada de decisões.
+orquestração de processos, Data Warehouse, Data Lake, governança de dados e visualização de
+informações para apoiar a tomada de decisões.
 
 ---
 
@@ -68,6 +68,8 @@ a tomada de decisões.
 
 ### Engenharia e análise de dados
 - ETL/ELT e construção de pipelines de dados
+- Orquestração de workflows com **Apache Airflow**
+- Governança, catálogo e classificação de metadados com **Apache Atlas**
 - Data Warehouse e Data Lake
 - Modelagem de dados relacionais
 - SQL e qualidade/validação de dados
