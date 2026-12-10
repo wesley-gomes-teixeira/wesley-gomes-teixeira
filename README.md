@@ -33,29 +33,6 @@ informações para apoiar a tomada de decisões.
 
 ---
 
-## Experiência profissional
-
-### Universidade do Estado de Minas Gerais (UEMG)
-**Assistente de TI — Desenvolvimento e Suporte**  
-*Ago/2025 – atualmente*
-
-- Automação de fluxos de trabalho e processos internos.
-- Gestão de ativos de TI, inventário, hardware e conformidade de licenças.
-- Desenvolvimento, manutenção e customização de sistemas internos, incluindo GLPI.
-- Suporte à infraestrutura e aos serviços de tecnologia da informação.
-- Apoio à governança, ao planejamento e ao acompanhamento de projetos de TI.
-
-**Estagiário de TI**  
-*Ago/2023 – Ago/2025*
-
-- Levantamento e análise de requisitos para sistemas internos.
-- Desenvolvimento de aplicações utilizando Laravel.
-- Construção e execução de processos ETL, com foco na consistência e qualidade dos dados.
-- Administração de bancos de dados MySQL e otimização de consultas.
-- Suporte técnico de níveis 1 e 2 e apoio à infraestrutura e aos serviços de rede.
-
----
-
 ## Tecnologias e competências
 
 ### Linguagens
